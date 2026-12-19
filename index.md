@@ -101,7 +101,7 @@ Vanilla Stochastic Gradient Descent**
 ## Reviewing
 
 - Conferences: AISTATS, ICML, ICLR, NeurIPS.
-- Journals: [Journal of Machine Learning Research](https://www.jmlr.org/), [Annals of Statistics](https://imstat.org/journals-and-publications/annals-of-statistics/).
+- Journals: [Journal of Machine Learning Research](https://www.jmlr.org/), [Annals of Statistics](https://imstat.org/journals-and-publications/annals-of-statistics/), [TMLR](https://jmlr.org/tmlr/).
 
 
 
