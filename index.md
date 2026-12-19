@@ -10,10 +10,21 @@ Previously, I was a postdoctoral researcher in the same team (2024–2026) and i
 ## Research Interests
 My research lies at the intersection of high-dimensional statistics, optimization, and theoretical machine learning. My current work focuses on the dynamics, implicit bias, and generalization of gradient-based learning algorithms, with particular interest in feature learning and the role of data geometry.
 
+## Preprints
+- **When Does Row Normalization Help Spectral Gradient Descent? A Statistical Perspective**
+  <br>
+  G. Braun, I. Hashimoto, M. Imaizumi, Preprint [[Arxiv](https://arxiv.org/abs/2612.17944)]
+
+- **Autoencoders with Learnable Activation Achieve Optimal Reconstruction on Nonlinear Manifolds**
+  <br> H. Lee, G. Braun, M. Imaizumi, Preprint [[Arxiv](https://arxiv.org/abs/2612.14268)]
+
+- **High-Dimensional Off-Policy Evaluation without Sample Splitting using an Onsager Correction**
+  <br> S. Jain, G. Braun, M. Imaizumi, Preprint [[Arxiv](https://arxiv.org/pdf/2611.08794)]
+
 ## Publications
 - **Overfitting of Spectral Gradient Descent: How Matrix Geometry Shapes Generalization and Implicit Bias**
   <br>
-  G. Braun, I. Hashimoto, M. Imaizumi, Preprint [[Arxiv](https://arxiv.org/abs/2609.32270)]
+  G. Braun, I. Hashimoto, M. Imaizumi, ICLR (2027) [[Arxiv](https://arxiv.org/abs/2609.32270)]
 
 - **Spectral Gradient Descent Mitigates Anisotropy-Driven Misalignment: A
 Case Study in Phase Retrieval**
@@ -59,16 +70,19 @@ Vanilla Stochastic Gradient Descent**
   G. Braun, H. Tyagi, and C. Biernacki, AISTATS (2021). [[PMLR](https://proceedings.mlr.press/v130/braun21a.html)] [[Code](https://github.com/glmbraun/mNodes)][[Poster](https://glmbraun.github.io/documents/Poster_AISTATS_2021.pdf)]
 
 ## Invited Talks
-- **Learning Dynamics of Phase Retrieval under Power-Law Data** 
+- **Overfitting of Spectral Gradient Descent: How Matrix Geometry Shapes Generalization and Implicit Bias**<br>
+  [WLDS2](https://1sa014kawa.github.io/wlds2/), Tokyo, Nov. 2026
+  
+- **Learning Dynamics of Phase Retrieval under Power-Law Data** <br>
     [IMS-APRM](https://ims-aprm2026.sta.cuhk.edu.hk/), Hong-Kong, June 2026
    
-- **Spectral Gradient Descent Mitigates Anisotropy-Driven Misalignment: A Case Study in Phase Retrieval**  
+- **Spectral Gradient Descent Mitigates Anisotropy-Driven Misalignment: A Case Study in Phase Retrieval**  <br>
   [MyJP-SIM² 2026](https://qingfeng-liu.github.io/MyJP-SIM2_2026.html), Tokyo
   
-- **How Anisotropy Shapes Learning Dynamics and the Role of Optimization Geometry**  
+- **How Anisotropy Shapes Learning Dynamics and the Role of Optimization Geometry**  <br>
   [FIMI 2026](https://fimiws.github.io/fimi2026/), Tokyo.
 
-- **異方性データを用いたシングルインデックスモデルの学習：バニラSGDの解析**  
+- **異方性データを用いたシングルインデックスモデルの学習：バニラSGDの解析**  <br>
   [FIT 2025](https://www.ipsj.or.jp/event/fit/fit2025/abstract/data/html/event/TCS4-2.html), Sapporo.
 
 - **Clustering de graphes bipartis en grande dimension : limites statistiques et algorithmes efficaces**
